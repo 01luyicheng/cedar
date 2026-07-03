@@ -52,7 +52,7 @@
     "@types/babel__core": "7.20.5",
     "@types/jscodeshift": "17.3.0",
     "@types/yargs": "17.0.35",
-    "memfs": "4.57.7",
+    "memfs": "4.57.8",
     "publint": "0.3.21",
     "ts-dedent": "2.3.0",
     "tsx": "4.22.4",
